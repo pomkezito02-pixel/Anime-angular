@@ -1,0 +1,23 @@
+body { margin: 0; background: #141519; color: #fff; font-family: Arial, sans-serif; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: #000; border-bottom: 2px solid #f47521; }
+.navbar h1 { color: #f47521; margin: 0; font-size: 1.5rem; }
+.navbar form { display: flex; gap: 8px; }
+.navbar input { padding: 8px 12px; border-radius: 4px; border: none; }
+.navbar button { padding: 8px 16px; background: #f47521; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+main { padding: 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
+.card { background: #23252b; border-radius: 6px; overflow: hidden; transition: transform .2s; cursor: pointer; }
+.card:hover { transform: scale(1.05); }
+.card img { width: 100%; height: 230px; object-fit: cover; display: block; }
+.card-info { padding: 10px; }
+.card-info h3 { font-size: .9rem; margin: 0 0 6px; }
+.card-info p { font-size: .8rem; margin: 0; color: #a0a0a0; }
+.error { color: #ff6b6b; }
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.8); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 10; }
+.modal { position: relative; display: flex; gap: 20px; max-width: 700px; width: 100%; background: #23252b; border-radius: 8px; overflow: hidden; }
+.modal img { width: 240px; object-fit: cover; }
+.modal-info { padding: 20px; }
+.modal-info h2 { color: #f47521; margin-top: 0; }
+.meta { color: #a0a0a0; }
+.close { position: absolute; top: 8px; right: 8px; background: #f47521; color: #fff; border: none; border-radius: 50%; width: 30px; height: 30px; cursor: pointer; }
+@media (max-width: 600px) { .modal { flex-direction: column; } .modal img { width: 100%; height: 280px; } }
